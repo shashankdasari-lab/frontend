@@ -1,0 +1,36 @@
+# This file tracks properties of this Flutter project.
+# Used by Flutter tool to assess capabilities and perform upgrades etc.
+#
+# Properties:
+#   flutter_root: The root directory of the flutter SDK.
+#       This is used by the tool to lookup flutter sdks in operation.
+#       If unset (/), an error message will be generated, and tools will exit.
+#
+#   project_type: The type of the project; one of [app, package, plugin].
+#       New project types may be introduced in the future.
+#
+#   homepage: The homepage of the project; displayed by pub list -o json.
+#
+#   documentation: The documentation of the project; displayed by pub list -o json.
+#
+#   repository: The repository of the project; displayed by pub list -o json.
+#
+#   issue_tracker: The issue tracker for the project; displayed in GitHub new issue template.
+#
+#   Don't edit the properties below; they are added by flutter pub get.
+
+version:
+  revision: 84f98126d48c4c5d8b7819d7c6b1cddb5d9e3b6f
+  channel: stable
+
+project_type: app
+
+# Tracks metadata associated with this project.
+# This file should be version controlled.
+
+migration:
+  platforms:
+    - platform: root
+      create_base_configuration: true
+      base_language: dart
+      version: "1.0.0"
